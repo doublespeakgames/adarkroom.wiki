@@ -1,11 +1,11 @@
-## Narrative ## 
+## Narrative 
 A Dark Room relies on sentence structure and abuses of grammar to maintain an unsettling atmosphere. Yes, I shamelessly stole this technique from Cormac McCarthy. Here are a few things to keep in mind when writing new narrative:
 * Sentences never start with capital letters, and are as clipped as possible. Instead of using commas, try breaking your thought into two shorter sentences.
 * The player character is never referred to. No personal pronouns, and no direct dialogue.
 * The alien race that the player character belongs to are called Wanderers. With the lack of capitalization, this remains ambiguous. Almost every friendly interaction the player has is with another Wanderer. Feel free to use this noun liberally.
 * The player is not the hero of the story. This is reinforced more often the further the player travels from the village. Forcing the player to do horrible things to make progress is par for the course, but not too early on.
 
-## Areas for expansion ##
+## Areas for expansion 
 There is lots of room for new content in A Dark Room. Here are some ideas to get you started, but don't feel like you have to stick to them.
 * **More paths through each of the defined set-pieces** The more ways through an area, the less repetitive the game feels.
 * **More enemies** More is better, right? Not sure how new enemy types could be differentiated, but it's something to think about.

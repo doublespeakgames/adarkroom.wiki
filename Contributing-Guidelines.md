@@ -1,10 +1,10 @@
 Thanks for contributing! These guidelines are an attempt to keep the code consistent and the maintenance of the project easier. Feel free to add suggestions and more information.
 
-# Code Style
+## Code Style
 
 Tabs are used for indenting code blocks.
 
-# Pull Requests
+## Pull Requests
 
 Create pull requests from a branch with a meaningful name, so that merge commits have useful information.
 

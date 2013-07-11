@@ -2,7 +2,9 @@ Thanks for contributing! These guidelines are an attempt to keep the code consis
 
 ## What to work on
 
-Take a look at the [open issues](https://github.com/Continuities/adarkroom/issues) for ideas of what might be worked on.
+Take a look at the [list of things to work on](https://github.com/Continuities/adarkroom/wiki/List-of-Things-to-Work-On) for the full picture, but here are some basic suggestions.
+
+Bug fixes and code clean-up are always a good idea. Look for bugs in the list of open issues.
 
 Improving the gameplay experience on mobile devices has been an early effort, testing and improving on this work would be greatly appreciated.
 

@@ -1,5 +1,11 @@
 Thanks for contributing! These guidelines are an attempt to keep the code consistent and the maintenance of the project easier. Feel free to add suggestions and more information.
 
+## What to work on
+
+Take a look at the [open issues](https://github.com/Continuities/adarkroom/issues) for ideas of what might be worked on.
+
+Improving the gameplay experience on mobile devices has been an early effort, testing and improving on this work would be greatly appreciated.
+
 ## Code Style
 
 Tabs are used for indenting code blocks.

@@ -21,3 +21,5 @@ Each commit should encapsulate a single addition or change. Multiple commits sho
 Similarly, if a pull request makes two functional changes then each change should be made in its own commit where possible. If refactoring or code clean-up is performed as well as a functional change put these into separate commits.
 
 In this way, it is easy to see when specific functionality is introduced, and easier to merge sections of a pull request that are useful even if the functional change is not appropriate.
+
+For a useful guide on how to structure your commit message, see [tpope's note on commit messages](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html).

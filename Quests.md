@@ -1,3 +1,5 @@
+The following is a suggestion for a gameplay addition for the game. It would require minor additions to the map screen, some work with the way map data is revealed, and the addition of a new type of object, the Quest.
+
 As the player starts to explore more of the area around the village, they start to get quests. Quests are received when a wanderer happens upon the town, and requests that the player perform some task for a reward. When a quest is accepted, a new marker will appear on the map, and the player will be given a general direction towards that marker. Once the player has reached the marker, they must complete the task and return to the village to get the reward.
 
 ## Receiving Quests

@@ -17,3 +17,5 @@ There is lots of room for new content in A Dark Room. Here are some ideas to get
 * ~~**Serverless save states** People are constantly asking for a way to transfer their saves from one computer to another, but I don't want to implement a server-side component. Mainly because I am cheap and don't want to pay for the bandwidth. There should be a way to encode the gamestate into a string of characters so that it could be easily copied and pasted.~~
 * **Alternate ending?** I've seen some rumours that there is an alternate ending to ADR. There isn't, but there could be!
 
+## Visuals
+* No colors are used in A Dark Room; only black, white, and grey.

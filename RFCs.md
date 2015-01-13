@@ -13,7 +13,7 @@ _Table of Contents_
   * [New Game Mechanics](#new game mechanics)
   * [Improved Interface](#improved-interface)
   * [Serverless Save States](#serverless-save-states)
-  * [Alternate Ending?](#alternate-ending?)
+  * [Alternate Ending?](#alternate-ending)
 
 ##Scoring
 A suggestion that could be added to the game is a scoring system. The score system would tie in with the Share link, making ADR a slightly more social game, and hopefully increasing popularity. This could become even more topical with the Prestige system, having a multiplier for the amount of times completed; and if quests are ever implemented, they would offer a significant boost. This would add a competitive element to the game, and challenge players.

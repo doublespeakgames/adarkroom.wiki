@@ -2,15 +2,13 @@ Thanks for contributing! These guidelines are an attempt to keep the code consis
 
 ## What to work on
 
-Take a look at the [list of things to work on](https://github.com/Continuities/adarkroom/wiki/List-of-Things-to-Work-On) for the full picture, but here are some basic suggestions.
-
-Bug fixes and code clean-up are always a good idea. Look for bugs in the list of open issues.
-
-Improving the gameplay experience on mobile devices has been an early effort, testing and improving on this work would be greatly appreciated.
+Take a look at the [Request for Comments (RFCs)](https://github.com/Continuities/adarkroom/wiki/RFCs) for some large ideas, or look at the [issue tracker](https://github.com/Continuities/adarkroom/issues) to find more suggestions and bugs to fix.
 
 ## Code Style
 
 Tabs are used for indenting code blocks.
+`{` and `[` brackets are on the same line as statement.
+`}` and `]` brackets are on a new line.
 
 ## Pull Requests
 

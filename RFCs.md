@@ -1,19 +1,19 @@
 There is lots of room for new content in A Dark Room. Here are some ideas to get you started, but don't feel like you have to stick to them.
 
 _Table of Contents_
-  * [Questing](#Questing)
-  * [Scoring](#Scoring)
-  * [Skill Trees](#Skill_Trees)
-  * [Roaming Boss Mobs]()
-  * [More Storyline Paths]()
-  * [More Enemies]()
-  * [More Set-Piece Areas]()
-  * [More Events]()
-  * [New Gear Tiers]()
-  * [New Game Mechanics]()
-  * [Improved Interface]()
-  * [Serverless Save States]()
-  * [Alternate Ending?]()
+  * [Questing](#questing)
+  * [Scoring](#scoring)
+  * [Skill Trees](#skill-trees)
+  * [Roaming Boss Mobs](#roaming-boss-mobs)
+  * [More Storyline Paths](#more-storyline-paths)
+  * [More Enemies](#more-enemies)
+  * [More Set-Piece Areas](#more-set-piece-areas)
+  * [More Events](#more-events)
+  * [New Gear Tiers](#new-gear-tiers)
+  * [New Game Mechanics](#new game mechanics)
+  * [Improved Interface](#improved-interface)
+  * [Serverless Save States](#serverless-save-states)
+  * [Alternate Ending?](#alternate-ending?)
 
 ##Scoring
 A suggestion that could be added to the game is a scoring system. The score system would tie in with the Share link, making ADR a slightly more social game, and hopefully increasing popularity. This could become even more topical with the Prestige system, having a multiplier for the amount of times completed; and if quests are ever implemented, they would offer a significant boost. This would add a competitive element to the game, and challenge players.

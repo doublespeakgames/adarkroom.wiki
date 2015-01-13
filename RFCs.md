@@ -6,9 +6,14 @@ _Table of Contents_
   * [Skill Trees](#Skill_Trees)
   * [Roaming Boss Mobs]()
   * [More Storyline Paths]()
-  * []()
-  * []()
-  * []()
+  * [More Enemies]()
+  * [More Set-Piece Areas]()
+  * [More Events]()
+  * [New Gear Tiers]()
+  * [New Game Mechanics]()
+  * [Improved Interface]()
+  * [Serverless Save States]()
+  * [Alternate Ending?]()
 
 ##Scoring
 A suggestion that could be added to the game is a scoring system. The score system would tie in with the Share link, making ADR a slightly more social game, and hopefully increasing popularity. This could become even more topical with the Prestige system, having a multiplier for the amount of times completed; and if quests are ever implemented, they would offer a significant boost. This would add a competitive element to the game, and challenge players.
@@ -34,14 +39,14 @@ Stuff happens when you're hanging out in the village, but not enough stuff! Add 
 ##New Gear Tiers
 This one is awesome, but will probably require some re-tooling of the interface to support. The current build list is already touching the bottom of the 700px viewport when fully populated, so some rejiggering will be necessary.
 
-##New game mechanics
+##New Game Mechanics
 The largest undertaking. In my original plan, space wasn't the end of the game. There was going to be a whole new mechanic after leaving the planet, but I cut it to keep the scope manageable. If anyone wants to take this on, it'd be amazing.
 
-##Improved interface
+##Improved Interface
 I hate the way the buttons bounce around after combat and during exploration, but I was too lazy to fix it.
 
-##~~Serverless save states~~ 
+##~~Serverless Save States~~ 
 ~~People are constantly asking for a way to transfer their saves from one computer to another, but I don't want to implement a server-side component. Mainly because I am cheap and don't want to pay for the bandwidth. There should be a way to encode the gamestate into a string of characters so that it could be easily copied and pasted.~~
 
-##Alternate Ending?##
+##Alternate Ending?
 I've seen some rumours that there is an alternate ending to ADR. There isn't, but there could be!

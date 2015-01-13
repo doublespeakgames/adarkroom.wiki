@@ -6,9 +6,7 @@ Take a look at the [Request for Comments (RFCs)](https://github.com/Continuities
 
 ## Code Style
 
-Tabs are used for indenting code blocks.  
-`{` and `[` brackets are on the same line as statement.  
-`}` and `]` brackets are on a new line.  
+We are currently in the process of enforcing [JSHint](http://jshint.com/) compliance for our JavaScript code.
 
 ## Pull Requests
 

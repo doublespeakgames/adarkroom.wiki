@@ -2,7 +2,7 @@ Thanks for contributing! These guidelines are an attempt to keep the code consis
 
 ## What to work on
 
-Take a look at the [Request for Comments (RFCs)](https://github.com/Continuities/adarkroom/wiki/RFCs) for some large ideas, or look at the [issue tracker](https://github.com/Continuities/adarkroom/issues) to find more suggestions and bugs to fix.
+Take a look at the [[Suggestions]] for some large ideas, or look at the [issue tracker](https://github.com/Continuities/adarkroom/issues) to find more suggestions and bugs to fix.
 
 ## Code Style
 

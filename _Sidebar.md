@@ -1,7 +1,7 @@
 ##[A Dark Room Wiki](Home)
   * [[Design Guide]]
   * [[Contributing]]
-  * [[RFCs]]
+  * [[Suggestions]]
     * [[Quests]]
     * [Scoring](RFCs#scoring)
     * [Skill Trees](RFCs#skill-trees)

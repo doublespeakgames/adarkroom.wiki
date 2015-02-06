@@ -10,7 +10,7 @@ _Table of Contents_
   * [More Set-Piece Areas](#more-set-piece-areas)
   * [More Events](#more-events)
   * [New Gear Tiers](#new-gear-tiers)
-  * [New Game Mechanics](#new game mechanics)
+  * [New Game Mechanics](#new-game-mechanics)
   * [Improved Interface](#improved-interface)
   * [Serverless Save States](#serverless-save-states)
   * [Alternate Ending?](#alternate-ending)

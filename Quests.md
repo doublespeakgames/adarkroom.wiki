@@ -1,4 +1,4 @@
-**Since this is a large brainstorm on quests, it's a separate page than the other [[RFCs]].**
+**Since this is a large brainstorm on quests, it's a separate page than the other [[Suggestions]].**
 
 The following is a suggestion for a gameplay addition for the game. It would require minor additions to the map screen, some work with the way map data is revealed, and the addition of a new type of object, the Quest.
 

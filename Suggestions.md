@@ -12,7 +12,7 @@ _Table of Contents_
   * [New Gear Tiers](#new-gear-tiers)
   * [New Game Mechanics](#new-game-mechanics)
   * [Improved Interface](#improved-interface)
-  * [Serverless Save States](#serverless-save-states)
+  * ~~[Serverless Save States](#serverless-save-states)~~
   * [Alternate Ending?](#alternate-ending)
 
 ##Scoring

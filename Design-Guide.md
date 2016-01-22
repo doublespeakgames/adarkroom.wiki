@@ -1,5 +1,5 @@
 ## Narrative 
-A Dark Room relies on sentence structure and abuses of grammar to maintain an unsettling atmosphere. Yes, I shamelessly stole this technique from Cormac McCarthy. Here are a few things to keep in mind when writing new narrative:
+A Dark Room relies on sentence structure and abuses of grammar to maintain an unsettling atmosphere. Yes, I shamelessly stole this technique from Cormac McCarthy ([Cormac McCarthy](https://en.wikipedia.org/wiki/Cormac_McCarthy)). Here are a few things to keep in mind when writing new narrative:
 * Sentences never start with capital letters, and are as clipped as possible. Instead of using commas, try breaking your thought into two shorter sentences. Use "the" as little as possible.
 * The player character is never referred to. No personal pronouns, and no direct dialogue.  
 **Example:** don't write "fire ravages one of your huts"; but rather "fire ravages one of *the* huts".

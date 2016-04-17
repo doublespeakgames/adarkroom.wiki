@@ -1,4 +1,4 @@
-There is lots of room for new content in A Dark Room. Here are some ideas to get you started, but don't feel like you have to stick to them. Of course, we have many open [issues](https://github.com/Continuities/adarkroom/issues) as well.
+There is lots of room for new content in A Dark Room. Here are some ideas to get you started, but don't feel like you have to stick to them. Of course, we have many open [issues](adarkroom/issues) as well.
 
 _Table of Contents_
   * [[Quests]]

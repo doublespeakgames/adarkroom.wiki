@@ -4,6 +4,10 @@ Thanks for contributing! These guidelines are an attempt to keep the code consis
 
 Take a look at the [[Suggestions]] for some large ideas, or look at the [issue tracker](https://github.com/Continuities/adarkroom/issues) to find more suggestions and bugs to fix.
 
+## Translate
+
+Take a look at the [[Translating]] to find out how to translate A Dark Room in your language.
+
 ## Code Style
 
 We are currently in the process of enforcing [JSHint](http://jshint.com/) compliance for our JavaScript code.

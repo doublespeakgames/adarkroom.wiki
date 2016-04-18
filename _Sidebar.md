@@ -1,6 +1,7 @@
 ##[A Dark Room Wiki](Home)
   * [[Design Guide]]
   * [[Contributing]]
+  * [[Translating]]
   * [[Suggestions]]
     * [[Quests]]
     * [Scoring](Suggestions#scoring)

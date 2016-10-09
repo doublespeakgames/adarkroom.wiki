@@ -21,9 +21,9 @@ First, we need to update the .po file (which will be used to translate) from the
 
 With PoEdit:
 
-1. Open the `.po` file located in `adarkroom/langs/<YOUR LANG>/strings.po`
-2. In the 'catalogue' menu, select 'update from POT file...'
-3. Choose the `.pot` file located in `adarkroom/langs/adarkroom.pot`
+1. Open the `.po` file located in `adarkroom/lang/<YOUR LANG>/strings.po`
+2. In the 'Catalog' menu, select 'Update from POT file...'
+3. Choose the `.pot` file located in `adarkroom/lang/adarkroom.pot`
 
 #### Translate
 You have now an up-to-date `strings.po`, ready to be translated. 
@@ -35,7 +35,7 @@ Now that the `strings.po` file is translated (don't forget to save it!), you can
 
 1. Open a terminal
 2. `cd adarkroom`
-3. `./tools/po2js.py langs/<YOUR LANG>/strings.po`
+3. `./tools/po2js.py lang/<YOUR LANG>/strings.po`
 
 These steps will create a brand new `strings.js`, based on the content of the `strings.po` file.
 

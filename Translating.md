@@ -14,7 +14,7 @@ In order to translate A Dark Room, you'll need a few tools:
 - a **'PO' editor**, for example [PoEdit](https://poedit.net/).
 
 ## Translation Process
-Here's how to make sure your translation work is going to be complete. Remember to follow, even in your language, the guidelines provided in the [Design Guide](../Design-Guide)
+Here's how to make sure your translation work is going to be complete. Remember to follow, even in your language, the guidelines provided in the [Design Guide](../wiki/Design-Guide)
 
 #### Update PO
 First, we need to update the .po file (which will be used to translate) from the .pot file (the main file containing all the strings)

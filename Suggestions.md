@@ -14,6 +14,7 @@ _Table of Contents_
   * [Improved Interface](#improved-interface)
   * ~~[Serverless Save States](#serverless-save-states)~~
   * [Alternate Ending?](#alternate-ending)
+  * [Slight Aesthetic Changes](#slight-aesthetic-changes)
 
 ## Scoring
 A suggestion that could be added to the game is a scoring system. The score system would tie in with the Share link, making ADR a slightly more social game, and hopefully increasing popularity. This could become even more topical with the Prestige system, having a multiplier for the amount of times completed; and if quests are ever implemented, they would offer a significant boost. This would add a competitive element to the game, and challenge players.
@@ -50,3 +51,9 @@ I hate the way the buttons bounce around after combat and during exploration, bu
 
 ## Alternate Ending?
 I've seen some rumours that there is an alternate ending to ADR. There isn't, but there could be!
+
+## Slight Aesthetic Changes
+The game gets slightly dull to look at for a long time (in my opinion), therefore some slight aesthetic changes could be introduced. For examples:
+* Quiet ambient sounds depending on the area (slight creaking of wood, crackling fire, wind, rain, etc.)
+* Gentle soundtrack
+* Colour changes based on the state of the game (i.e. a slight orange glow when first lighting the fire)

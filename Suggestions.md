@@ -12,7 +12,6 @@ _Table of Contents_
   * [New Gear Tiers](#new-gear-tiers)
   * [New Game Mechanics](#new-game-mechanics)
   * [Improved Interface](#improved-interface)
-  * ~~[Serverless Save States](#serverless-save-states)~~
   * [Alternate Ending?](#alternate-ending)
   * [Slight Aesthetic Changes](#slight-aesthetic-changes)
 
@@ -46,9 +45,6 @@ The largest undertaking. In my original plan, space wasn't the end of the game. 
 ## Improved Interface
 I hate the way the buttons bounce around after combat and during exploration, but I was too lazy to fix it.
 
-## ~~Serverless Save States~~ 
-~~People are constantly asking for a way to transfer their saves from one computer to another, but I don't want to implement a server-side component. Mainly because I am cheap and don't want to pay for the bandwidth. There should be a way to encode the gamestate into a string of characters so that it could be easily copied and pasted.~~
-
 ## Alternate Ending?
 I've seen some rumours that there is an alternate ending to ADR. There isn't, but there could be!
 
@@ -57,3 +53,5 @@ The game gets slightly dull to look at for a long time (in my opinion), therefor
 * Quiet ambient sounds depending on the area (slight creaking of wood, crackling fire, wind, rain, etc.)
 * Gentle soundtrack
 * Colour changes based on the state of the game (i.e. a slight orange glow when first lighting the fire)
+
+you could leave specific things at specific outposts however there is no guarantee that they wouldnt be stolen)
